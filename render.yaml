@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: npay-api
+    runtime: node
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /var/data
+      - key: UPLOADS_DIR
+        value: /var/data/uploads
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: ADMIN_PASSCODE
+        sync: false
+    disk:
+      name: npay-data
+      mountPath: /var/data
+      sizeGB: 1

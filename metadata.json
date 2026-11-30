@@ -1,0 +1,6 @@
+{
+  "name": "NPAY",
+  "description": "NPAY — Multi-vendor marketplace, VirtualFit fashion try-on, digital goods, and seller commerce platform.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
